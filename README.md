@@ -4,7 +4,7 @@ Independent product developer based in Paris. I build mobile apps, games and web
 
 ## Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="React Native, Expo, Swift, RevenueCat, React, TypeScript, JavaScript, Vue, Angular, HTML, CSS, GSAP, Node.js, PHP, Laravel, Symfony, Java, Spring, Python, Solidity, Supabase, MongoDB, MySQL, Git, GitHub, Docker, Linux, Bash, Figma" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg"><img src="./assets/tech-light.svg" alt="React Native, Expo, Swift, RevenueCat, React, TypeScript, JavaScript, Vue, Angular, HTML, CSS, GSAP, Node.js, PHP, Laravel, Symfony, Java, Spring, Python, Solidity, Supabase, MongoDB, MySQL, Git, GitHub, Docker, Linux, Bash, Figma" width="100%"></picture>
 
 ## Contact
 
